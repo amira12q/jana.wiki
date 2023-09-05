@@ -1,7 +1,7 @@
 Welcome to the jana wiki! 
-overview 
+# overview 
 my name is amira
-instruction 
+# instruction 
 open 
 close
 
